@@ -3,6 +3,6 @@
 [tools]
 1password = "latest"
 node = "26"
-prek = "0.6.0"
+prek = "0.6.1"
 terraform = "1.17.3"
 tflint = "0.66.0"
